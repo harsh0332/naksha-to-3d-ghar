@@ -1,0 +1,742 @@
+{
+ "name": "2BHK \u00b7 30 x 40 ft",
+ "units": "ft",
+ "plot": {
+  "w": 30,
+  "d": 40
+ },
+ "wallHeight": 10,
+ "rooms": [
+  {
+   "id": "verandah",
+   "name": "Verandah",
+   "x": 0,
+   "y": 36,
+   "w": 16,
+   "d": 4,
+   "floor": "stone",
+   "open": true
+  },
+  {
+   "id": "hall",
+   "name": "Hall",
+   "x": 0,
+   "y": 20,
+   "w": 16,
+   "d": 16,
+   "floor": "marble"
+  },
+  {
+   "id": "bed2",
+   "name": "Bedroom 2",
+   "x": 16,
+   "y": 26,
+   "w": 14,
+   "d": 14,
+   "floor": "wood"
+  },
+  {
+   "id": "lobby",
+   "name": "Lobby",
+   "x": 16,
+   "y": 20,
+   "w": 6,
+   "d": 6,
+   "floor": "marble"
+  },
+  {
+   "id": "bath",
+   "name": "Bathroom",
+   "x": 22,
+   "y": 20,
+   "w": 8,
+   "d": 6,
+   "floor": "bath"
+  },
+  {
+   "id": "dining",
+   "name": "Dining",
+   "x": 0,
+   "y": 12,
+   "w": 16,
+   "d": 8,
+   "floor": "marble"
+  },
+  {
+   "id": "rasoi",
+   "name": "Rasoi",
+   "x": 0,
+   "y": 0,
+   "w": 12,
+   "d": 12,
+   "floor": "kitchen"
+  },
+  {
+   "id": "store",
+   "name": "Store",
+   "x": 12,
+   "y": 0,
+   "w": 4,
+   "d": 6,
+   "floor": "tile"
+  },
+  {
+   "id": "pooja",
+   "name": "Pooja",
+   "x": 12,
+   "y": 6,
+   "w": 4,
+   "d": 6,
+   "floor": "pooja"
+  },
+  {
+   "id": "master",
+   "name": "Master Bedroom",
+   "x": 16,
+   "y": 6,
+   "w": 14,
+   "d": 14,
+   "floor": "wood"
+  },
+  {
+   "id": "dress",
+   "name": "Dressing",
+   "x": 16,
+   "y": 0,
+   "w": 6,
+   "d": 6,
+   "floor": "wood"
+  },
+  {
+   "id": "abath",
+   "name": "Attached Bath",
+   "x": 22,
+   "y": 0,
+   "w": 8,
+   "d": 6,
+   "floor": "bath"
+  }
+ ],
+ "openings": [
+  {
+   "type": "door",
+   "main": true,
+   "axis": "y",
+   "at": 36,
+   "from": 2.5,
+   "to": 6,
+   "swing": -1
+  },
+  {
+   "type": "window",
+   "axis": "y",
+   "at": 36,
+   "from": 9,
+   "to": 14
+  },
+  {
+   "type": "window",
+   "axis": "x",
+   "at": 0,
+   "from": 25,
+   "to": 31
+  },
+  {
+   "type": "opening",
+   "axis": "y",
+   "at": 20,
+   "from": 2,
+   "to": 14,
+   "head": 8
+  },
+  {
+   "type": "opening",
+   "axis": "x",
+   "at": 16,
+   "from": 21,
+   "to": 25,
+   "head": 7.5
+  },
+  {
+   "type": "door",
+   "axis": "y",
+   "at": 26,
+   "from": 17.5,
+   "to": 20.5,
+   "swing": -1
+  },
+  {
+   "type": "door",
+   "axis": "x",
+   "at": 22,
+   "from": 21.5,
+   "to": 24,
+   "swing": 1
+  },
+  {
+   "type": "vent",
+   "axis": "x",
+   "at": 30,
+   "from": 22,
+   "to": 24
+  },
+  {
+   "type": "window",
+   "axis": "y",
+   "at": 40,
+   "from": 20,
+   "to": 26
+  },
+  {
+   "type": "window",
+   "axis": "x",
+   "at": 30,
+   "from": 30,
+   "to": 36
+  },
+  {
+   "type": "window",
+   "axis": "x",
+   "at": 0,
+   "from": 14,
+   "to": 18
+  },
+  {
+   "type": "opening",
+   "axis": "y",
+   "at": 12,
+   "from": 3,
+   "to": 8,
+   "head": 7.5
+  },
+  {
+   "type": "window",
+   "axis": "y",
+   "at": 0,
+   "from": 3,
+   "to": 9,
+   "sill": 3.6
+  },
+  {
+   "type": "window",
+   "axis": "x",
+   "at": 0,
+   "from": 3,
+   "to": 8,
+   "sill": 3.6
+  },
+  {
+   "type": "door",
+   "axis": "x",
+   "at": 12,
+   "from": 1.5,
+   "to": 4,
+   "swing": 1
+  },
+  {
+   "type": "opening",
+   "axis": "y",
+   "at": 12,
+   "from": 12.6,
+   "to": 15.4,
+   "head": 7
+  },
+  {
+   "type": "door",
+   "axis": "x",
+   "at": 16,
+   "from": 14,
+   "to": 17,
+   "swing": -1
+  },
+  {
+   "type": "window",
+   "axis": "x",
+   "at": 30,
+   "from": 10,
+   "to": 16
+  },
+  {
+   "type": "opening",
+   "axis": "y",
+   "at": 6,
+   "from": 17,
+   "to": 21,
+   "head": 7.5
+  },
+  {
+   "type": "door",
+   "axis": "y",
+   "at": 6,
+   "from": 24,
+   "to": 26.5,
+   "swing": -1
+  },
+  {
+   "type": "vent",
+   "axis": "y",
+   "at": 0,
+   "from": 25,
+   "to": 27
+  },
+  {
+   "type": "window",
+   "axis": "y",
+   "at": 0,
+   "from": 18,
+   "to": 20.5,
+   "sill": 4
+  },
+  {
+   "type": "vent",
+   "axis": "y",
+   "at": 0,
+   "from": 13,
+   "to": 15
+  }
+ ],
+ "railings": [
+  {
+   "axis": "y",
+   "at": 39.7,
+   "from": 7.5,
+   "to": 16
+  },
+  {
+   "axis": "y",
+   "at": 39.7,
+   "from": 0,
+   "to": 2.2
+  },
+  {
+   "axis": "x",
+   "at": 0.3,
+   "from": 36,
+   "to": 40
+  }
+ ],
+ "columns": [
+  [
+   0.5,
+   39.5
+  ],
+  [
+   7.5,
+   39.5
+  ]
+ ],
+ "furniture": [
+  {
+   "type": "jhoola",
+   "x": 11.6,
+   "y": 38,
+   "rot": 0
+  },
+  {
+   "type": "plant",
+   "x": 15,
+   "y": 39,
+   "rot": 0
+  },
+  {
+   "type": "sofa",
+   "x": 1.9,
+   "y": 28.6,
+   "rot": 90,
+   "w": 7
+  },
+  {
+   "type": "sofa",
+   "x": 11.5,
+   "y": 34.3,
+   "rot": 180,
+   "w": 5
+  },
+  {
+   "type": "rug",
+   "x": 7.4,
+   "y": 29,
+   "rot": 0,
+   "w": 6,
+   "d": 8
+  },
+  {
+   "type": "centerTable",
+   "x": 7.2,
+   "y": 28.8,
+   "rot": 90
+  },
+  {
+   "type": "tvUnit",
+   "x": 15.1,
+   "y": 30.5,
+   "rot": -90,
+   "w": 6
+  },
+  {
+   "type": "plant",
+   "x": 14.8,
+   "y": 35,
+   "rot": 0
+  },
+  {
+   "type": "plant",
+   "x": 1.2,
+   "y": 21.2,
+   "rot": 0
+  },
+  {
+   "type": "console",
+   "x": 19,
+   "y": 20.9,
+   "rot": 0
+  },
+  {
+   "type": "diningTable",
+   "x": 7.4,
+   "y": 16,
+   "rot": 0
+  },
+  {
+   "type": "plant",
+   "x": 14.9,
+   "y": 18.9,
+   "rot": 0
+  },
+  {
+   "type": "counter",
+   "x": 6,
+   "y": 1.05,
+   "rot": 0,
+   "w": 12,
+   "hob": true
+  },
+  {
+   "type": "counter",
+   "x": 1.05,
+   "y": 6,
+   "rot": 90,
+   "w": 8,
+   "sink": true
+  },
+  {
+   "type": "fridge",
+   "x": 10.6,
+   "y": 10.6,
+   "rot": -90
+  },
+  {
+   "type": "pantry",
+   "x": 11,
+   "y": 6.8,
+   "rot": -90,
+   "w": 4
+  },
+  {
+   "type": "washer",
+   "x": 14.6,
+   "y": 1.3,
+   "rot": 180
+  },
+  {
+   "type": "shelf",
+   "x": 15.3,
+   "y": 4.2,
+   "rot": -90
+  },
+  {
+   "type": "mandir",
+   "x": 14,
+   "y": 7.3,
+   "rot": 0
+  },
+  {
+   "type": "bed",
+   "x": 24,
+   "y": 16.6,
+   "rot": 180,
+   "w": 6
+  },
+  {
+   "type": "sideTable",
+   "x": 20.1,
+   "y": 19.1,
+   "rot": 180
+  },
+  {
+   "type": "sideTable",
+   "x": 27.9,
+   "y": 19.1,
+   "rot": 180
+  },
+  {
+   "type": "rug",
+   "x": 24,
+   "y": 13.4,
+   "rot": 0,
+   "w": 8,
+   "d": 4
+  },
+  {
+   "type": "tvUnit",
+   "x": 16.9,
+   "y": 10,
+   "rot": 90,
+   "w": 5
+  },
+  {
+   "type": "armchair",
+   "x": 28.2,
+   "y": 8,
+   "rot": -40
+  },
+  {
+   "type": "wardrobe",
+   "x": 17.1,
+   "y": 3,
+   "rot": 90,
+   "w": 5.4
+  },
+  {
+   "type": "dresser",
+   "x": 21.1,
+   "y": 2.6,
+   "rot": -90
+  },
+  {
+   "type": "wc",
+   "x": 28.7,
+   "y": 1.3,
+   "rot": 0
+  },
+  {
+   "type": "basin",
+   "x": 22.9,
+   "y": 2.2,
+   "rot": 90
+  },
+  {
+   "type": "shower",
+   "x": 28.4,
+   "y": 4.4,
+   "rot": 0
+  },
+  {
+   "type": "wc",
+   "x": 28.7,
+   "y": 21.3,
+   "rot": 0
+  },
+  {
+   "type": "basin",
+   "x": 25.4,
+   "y": 20.9,
+   "rot": 0
+  },
+  {
+   "type": "shower",
+   "x": 28.4,
+   "y": 24.5,
+   "rot": 0
+  },
+  {
+   "type": "bed",
+   "x": 25.4,
+   "y": 29.6,
+   "rot": 0,
+   "w": 5,
+   "kids": true
+  },
+  {
+   "type": "sideTable",
+   "x": 21.9,
+   "y": 27,
+   "rot": 0
+  },
+  {
+   "type": "study",
+   "x": 23,
+   "y": 38.6,
+   "rot": 180
+  },
+  {
+   "type": "wardrobe",
+   "x": 17.1,
+   "y": 34,
+   "rot": 90,
+   "w": 6
+  },
+  {
+   "type": "plant",
+   "x": 28.8,
+   "y": 38.8,
+   "rot": 0
+  }
+ ],
+ "tour": [
+  [
+   4.2,
+   47
+  ],
+  [
+   4.2,
+   39.5
+  ],
+  [
+   4.3,
+   35.5
+  ],
+  [
+   5.5,
+   31.5
+  ],
+  [
+   8.5,
+   26.5
+  ],
+  [
+   8.5,
+   21
+  ],
+  [
+   8.5,
+   16.5
+  ],
+  [
+   5.8,
+   13
+  ],
+  [
+   5.8,
+   8
+  ],
+  [
+   6.5,
+   12.5
+  ],
+  [
+   11,
+   15.8
+  ],
+  [
+   15.6,
+   15.5
+  ],
+  [
+   20.5,
+   13.5
+  ],
+  [
+   22.5,
+   12.5
+  ]
+ ],
+ "stills": [
+  {
+   "name": "exterior",
+   "p": [
+    4,
+    64
+   ],
+   "l": [
+    15,
+    24
+   ],
+   "h": 6.5,
+   "fov": 48,
+   "outside": true
+  },
+  {
+   "name": "entry",
+   "p": [
+    4.3,
+    42.5
+   ],
+   "l": [
+    4.6,
+    33
+   ],
+   "h": 5.2,
+   "fov": 80,
+   "outside": true
+  },
+  {
+   "name": "hall",
+   "p": [
+    14.2,
+    21.6
+   ],
+   "l": [
+    4.5,
+    33
+   ],
+   "h": 5.2,
+   "fov": 82
+  },
+  {
+   "name": "dining",
+   "p": [
+    13.5,
+    19.2
+   ],
+   "l": [
+    3.5,
+    9.5
+   ],
+   "h": 5.2,
+   "fov": 82
+  },
+  {
+   "name": "rasoi",
+   "p": [
+    8.6,
+    10.6
+   ],
+   "l": [
+    2.4,
+    2.4
+   ],
+   "h": 5.2,
+   "fov": 86
+  },
+  {
+   "name": "pooja",
+   "p": [
+    14,
+    17
+   ],
+   "l": [
+    14,
+    7
+   ],
+   "h": 4.8,
+   "fov": 50
+  },
+  {
+   "name": "master",
+   "p": [
+    17.4,
+    7.4
+   ],
+   "l": [
+    26,
+    18
+   ],
+   "h": 5.2,
+   "fov": 84
+  },
+  {
+   "name": "bed2",
+   "p": [
+    18.4,
+    38.8
+   ],
+   "l": [
+    26,
+    29.5
+   ],
+   "h": 5.2,
+   "fov": 84
+  }
+ ]
+}
