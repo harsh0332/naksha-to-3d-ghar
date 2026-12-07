@@ -49,4 +49,4 @@ Seeing and planning a home before it is built or furnished. It is not a construc
 
 ## Licence
 
-MIT, © 2026 Harsh Chouksey. The viewer bundles three.js (MIT, © three.js authors); its licence notice is kept inside `template/ghar.html`.
+MIT, © 2026 Harsh Chouksey. The viewer bundles three.js (MIT, © three.js authors); see `THIRD_PARTY.md`.
