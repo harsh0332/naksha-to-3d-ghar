@@ -36,8 +36,9 @@ Seeing and planning a home before it is built or furnished. It is not a construc
 ## What has been tested
 
 - **The example plan** (`examples/2bhk-30x40.json`, a 30 x 40 ft 2BHK): builds with no errors; every view works in Chrome on a Mac.
-- **Reading a photo:** Claude read a photo of a printed, dimensioned plan of that house with this skill. All 12 rooms came out at the right place and size. Of the 23 doors, windows and openings, 22 matched exactly and one was off by 0.1 ft. The first picture above is that run.
-- **Not tested yet:** hand-drawn sketches, plans with no sizes written on them, builder brochure pages, plans in metres, phones and tablets, and the Claude app upload route (the skill was run in Claude Code). The viewer draws one floor.
+- **Reading a plan picture (8 Dec 2026):** the picture is an AI-made photo of the printed, dimensioned plan of that house (a phone photo of real paper has not been tested yet). Run 1, in our own project: all 12 rooms at the right place and size; of the 23 doors, windows and openings, 22 matched exactly and one was off by 0.1 ft. Only the walls, openings, columns and railings were read from the picture; the furniture, tour and camera spots came from the example plan. The first picture above is that run.
+- **A fresh test:** a new Claude with only this repository cloned from GitHub (`examples/` and `docs/` deleted), the same picture and one line. 12 of 12 rooms right, 22 of 23 openings exact, one 0.1 ft off, one bathroom vent called a window. It chose all 32 pieces of furniture itself, `make.py` passed the first time, about five minutes in all.
+- **Not tested yet:** a phone photo of real paper, hand-drawn sketches, plans with no sizes written on them, builder brochure pages, plans in metres, phones and tablets, and the Claude app upload route (the skill was run in Claude Code). The viewer draws one floor.
 
 ## Files
 

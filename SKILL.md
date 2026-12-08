@@ -43,9 +43,11 @@ python3 scripts/make.py plan.json ghar.html
 
 - `units`: `"ft"` (default) or `"m"`.
 - Room `floor`: `marble`, `tile`, `wood`, `kitchen`, `bath`, `stone`, `pooja`. `"open": true` makes a room with no walls of its own (verandah, balcony, sit-out); give it `railings`.
-- Opening `type`: `door` (`swing` 1 or -1 picks the side it opens to, `main: true` for the main door), `opening` (no shutter; `head` sets its height, default 7), `window` (`sill` default 3), `vent` (high bathroom window).
+- Opening `type`: `door` (hinged at the `from` end; `swing: 1` opens towards the larger coordinate, i.e. towards `+y` on an `axis: "y"` wall, but towards `-x` on an `axis: "x"` wall; `-1` the other way; `main: true` for the main door), `opening` (no shutter; `head` sets its height, default 7), `window` (`sill` default 3), `vent` (high bathroom window).
+- `railings`: low 3 ft walls along the open edges of a verandah or balcony, written like openings (`axis`, `at`, `from`, `to`). `columns`: `[x, y]` centres of 0.9 ft square full-height pillars.
+- Furniture `x`, `y` is the **centre** of the piece. Footprints in feet (width x depth at `rot: 0`): sofa `w` x 3, armchair 2.6 x 2.6, centerTable 3.6 x 2, tvUnit `w` x 1.4, diningTable 6 x 3.3 plus chairs on all sides (about 9 x 6), bed `w` x 6.8, sideTable 1.6 x 1.5, wardrobe `w` x 2, pantry `w` x 1.8, dresser 3.4 x 1.5, study 4.6 x 2.1 plus a chair, counter `w` x 2, fridge 2.5 x 2.4, washer 2 x 2, shelf 3 x 1, mandir 2.8 x 2, wc 1.6 x 2.5, basin 2 x 1.4, shower 2.8 x 2.6, jhoola 5 x 1.7. `make.py` does not check furniture against walls or doors, so look at the 2D plan view.
 - Furniture `type`: `sofa` (`w`), `armchair`, `centerTable`, `rug` (`w`, `d`), `tvUnit` (`w`), `console`, `diningTable`, `bed` (`w`; `kids: true` for a blue single or queen), `sideTable`, `wardrobe` (`w`), `pantry` (`w`), `dresser`, `study`, `counter` (`w`; `hob: true` or `sink: true`), `fridge`, `washer`, `shelf`, `mandir`, `wc`, `basin`, `shower`, `plant`, `jhoola`.
-- A full example: `examples/2bhk-30x40.json`.
+- A full example: `examples/2bhk-30x40.json` (optional: the method above is enough without it).
 
 ## What the HTML does
 
@@ -53,6 +55,8 @@ Buttons: **2D plan** (top view with room names and sizes; drag furniture to move
 
 Links for pictures and video frames (add after `ghar.html`):
 `?view=top&ui=0` · `?view=doll&ui=0` · `?still=hall&ui=0` · `?view=tour&t=0.4&ui=0` (t from 0 to 1) · `?view=reveal&c=0.5&b=0.6&ui=0` (c = camera from plan to 3D, b = build from 0 to 1) · `&clay=1` for an all-white model · `&labels=0` to hide room names.
+
+To save one as a picture with Google Chrome installed: `sh scripts/shot.sh ghar.html "view=doll&ui=0" out.png 1080 1920` (the last two numbers are width and height). At a tall 9:16 size the dollhouse can be cut at the sides; use a square or 3:4 size for it.
 
 ## After the 3D house (optional)
 
